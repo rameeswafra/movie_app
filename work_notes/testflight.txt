@@ -1,0 +1,20 @@
+google console dashboard 
+close testing -->
+internal testting give the testers allow  
+
+
+
+test flight 
+
+build 
+dart tool
+lock
+pods -> lock delete 
+
+
+pub get 
+
+pod update 
+then go to pod file open xcode and versions 
+build
+publish 
