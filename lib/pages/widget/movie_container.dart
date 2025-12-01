@@ -46,6 +46,8 @@ class _MovieContainerState extends State<MovieContainer> {
                   fit: BoxFit.cover,
                 ),
               ),
+
+
               Text(widget.title, style: TextStyle(fontSize: 25)),
               SizedBox(height: 10),
               Text(
@@ -74,7 +76,7 @@ class _MovieContainerState extends State<MovieContainer> {
                 ],
               ),
               SizedBox(height: 10),
-            ],
+              ],
           ),
         ),
       ),

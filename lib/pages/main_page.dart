@@ -1,7 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/material.dart';
 import 'package:movie_app/models/movie_model.dart';
 import 'package:movie_app/pages/widget/movie_container.dart';
 import 'package:movie_app/services/movie_services.dart';
+
+import 'movie_details_page.dart';
 
 class MainPage extends StatefulWidget {
   const MainPage({super.key});
@@ -82,14 +85,26 @@ class _MainPageState extends State<MainPage> {
                 ),
               );
             }
-            return MovieContainer(
-             title: movieList[index].title ?? "",
-              imagePath:  movieList[index].posterPath ?? "",
-              releaseDate: movieList[index].releaseDate  ?? "",
-              overView: movieList[index].overview ?? "",
-              voteAverage: movieList[index].voteAverage ?? 0.0,
-              popularity: movieList[index].popularity ?? 0.0,
+            return InkWell(
+              onTap: (){ Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (context) => MovieDetailsPage(
+                    movie: movieList[index], // Pass full movie model
+                  ),
+                ),
+              );
 
+              },
+              child: MovieContainer(
+               title: movieList[index].title ?? "",
+                imagePath:  movieList[index].posterPath ?? "",
+                releaseDate: movieList[index].releaseDate  ?? "",
+                overView: movieList[index].overview ?? "",
+                voteAverage: movieList[index].voteAverage ?? 0.0,
+                popularity: movieList[index].popularity ?? 0.0,
+
+              ),
             );
           },
         ),
